@@ -16,7 +16,7 @@ function part(p,geo,mat,x,y,z,w,h,d,rz=0,rx=0,ry=0){
 const metal=(color)=>new T.MeshStandardMaterial({color,metalness:.44,roughness:.37,flatShading:true});
 const lit=color=>new T.MeshBasicMaterial({color});
 const dark=metal(0x182336),rubber=metal(0x0a0f1c),steel=metal(0x62788f),white=lit(0xfff8c6);
-function armor(p){
+function legacyArmor(p){
  const g=group(p),body=group(g),shell=metal(0xffffff),trim=metal(0xff6611),light=lit(0xff8822),glass=metal(0x071328);
  const fins=[],jets=[],arms=[],legs=[],plates=[];
  const cv=document.createElement('canvas');cv.width=cv.height=64;

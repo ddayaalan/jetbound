@@ -1,27 +1,27 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no,viewport-fit=cover">
-<title>Jetbound — Wings of Helios</title>
-<meta name="theme-color" content="#091322"><meta name="description" content="Pilot a powered suit above Helios City. Fly eight story missions, collect 30 suits and explore the bay in free ride.">
-<link rel="icon" href="emblem.svg"><link rel="stylesheet" href="style.css">
+<title>Iron Man — Wings of Helios</title>
+<meta name="theme-color" content="#091322"><meta name="description" content="Fly as Tony Stark above Helios City. Fly eight story missions, collect 33 suits and explore the bay in free ride.">
+<link rel="icon" href="emblem.svg"><link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
-<div id="art"></div>
-<canvas id="world"></canvas>
+<div id="art"><div id="photo"></div></div>
+<canvas id="world"></canvas><img id="face" hidden src="tony.jpg" alt="Tony Stark">
 <main id="home">
 <header>
-<div class="pilot"><img src="emblem.svg" alt=""><div><strong>SKY RIDER</strong><div id="rank"></div></div></div>
+<button class="pilot" data-do="photo0" title="View Tony Stark" aria-label="Tony Stark profile"><span class="portrait"></span><span><strong>TONY STARK</strong><span id="rank"></span></span></button>
 <nav><button data-do="audio" aria-label="Toggle sound" title="Toggle sound"></button><button data-do="settings" aria-label="Settings" title="Settings">@gear</button><button data-do="full" aria-label="Fullscreen" title="Fullscreen">@full</button></nav>
 </header>
 <section class="deck">
-<div class="logo"><h1>JET<span>BOUND</span></h1><div class="tag">WINGS OF HELIOS</div></div>
+<div class="logo"><h1>IRON MAN</h1><div class="tag">WINGS OF HELIOS</div></div>
 <div class="modes">
 <button class="row hot" data-do="story"><i>@book</i>Story Mode<b>@next</b></button>
 <button class="row" data-do="ride"><i>@plane</i>Free Ride<b>@next</b></button>
 <button class="row" data-do="hangar"><i>@helm</i>Suit Hangar<small id="owned"></small><b>@next</b></button>
 </div>
 </section>
-<footer><div><button data-do="controls">@keys Controls</button><button data-do="log">@cup Flight Log</button></div><div class="place">@pin Helios City<span></span></div></footer>
+<footer><div><button data-do="controls">@keys Controls</button><button data-do="log">@cup Flight Log</button></div><button class="album" data-do="photo3"><span class="frameIcon">⌖</span> Photo Gallery @next</button></footer>
 </main>
 <section id="hangar" hidden></section>
 <section id="hud" hidden>
@@ -29,7 +29,7 @@
 <button id="pause" class="sq" data-do="pause" aria-label="Pause">@pause</button>
 <div id="marker"><div>◇</div><span></span></div><div id="aim"></div>
 <div id="flash"></div><div id="notice"></div>
-<div id="gauges"><div><strong id="speed"></strong> KM/H &nbsp; <span id="alt"></span> M</div><div class="meter">Hull<meter min="0" max="100" id="hp"></meter></div><div class="meter">Boost<meter min="0" max="100" id="fuel"></meter></div></div>
+<div id="gauges"><span class="portrait"></span><div><strong id="speed"></strong> KM/H &nbsp; <span id="alt"></span> M</div><div class="meter">Hull<meter min="0" max="100" id="hp"></meter></div><div class="meter">Boost<meter min="0" max="100" id="fuel"></meter></div></div>
 <canvas id="radar" width="256" height="256"></canvas>
 <div id="assist"></div>
 <div id="touch"><div id="stick"><div></div></div><div id="actions">
@@ -39,5 +39,5 @@
 </section>
 <div id="overlay" hidden><article id="panel" role="dialog" aria-modal="true" aria-labelledby="heading"></article></div>
 <div id="toast" role="status"></div>
-<script src="three.min.js"></script><script src="model.js"></script><script src="flight.js"></script><script src="app.js"></script>
+<script src="three.min.js"></script><script src="model.js?v=2"></script><script src="stark.js?v=2"></script><script src="flight.js?v=2"></script><script src="app.js?v=2"></script>
 </body></html>

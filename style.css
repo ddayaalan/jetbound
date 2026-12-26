@@ -103,7 +103,7 @@ meter::-moz-meter-bar{background:var(--bar,var(--hot))}
 #marker{position:absolute;transform:translate(-50%,-50%);color:#fff;display:grid;place-items:center}
 #marker div{font:32px/1 Arial;color:#ffdc78;text-shadow:0 1px 4px #451700}
 #marker span{position:absolute;top:105%;background:#06152dbd;font-size:15px;white-space:nowrap;padding:1px 6px;letter-spacing:.04em}
-#aim{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:28px;height:28px;border:2px solid #ffffffa6;border-radius:50%;box-shadow:0 0 4px #0015}
+#aim{position:absolute;left:50%;top:40%;transform:translate(-50%,-50%);width:28px;height:28px;border:2px solid #ffffffa6;border-radius:50%;box-shadow:0 0 4px #0015}
 #aim:after{content:"";position:absolute;background:white;inset:10px;border-radius:50%}
 #flash{box-shadow:inset 0 0 90px #ff2800;opacity:0}
 #notice,#assist{left:50%;transform:translateX(-50%);border:none;text-align:center;white-space:nowrap}
@@ -152,3 +152,72 @@ nav{gap:6px}nav button{width:38px;height:38px}
 .row{height:9.4vh;font-size:4.3vh;min-height:0}.modes{width:60vh}.logo{margin-bottom:4vh}
 #hangar h2{font-size:25px;margin:6px 0}#spec .btn{padding:7px;min-height:36px;font-size:15px}#spec .hint{font-size:13px;margin-top:6px}#grid{gap:3px}
 }
+
+/* Iron Man */
+:root{--hot:#ffbc55}
+#art{background:linear-gradient(0deg,#06080f 0%,#070f1b66 24%,#08111be0),url(helios.webp) left 60%/max(140vw,178vh) auto no-repeat,#08111c}
+#photo{position:absolute;inset:0;background:linear-gradient(0deg,#050b15ed,transparent 22%,transparent 81%,#02091650),linear-gradient(90deg,#03091452,#05091555 35%,transparent 64%),url(repulsor.jpg) right 0 top 21%/max(60vw,72vh) auto no-repeat;mask-image:linear-gradient(90deg,transparent 39.9%,#000 61%)}
+#art:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#050b15e8,transparent 23%),linear-gradient(110deg,#0b0f18a3,transparent 60%)}
+.portrait{display:block;flex:none;width:68px;height:68px;border-radius:50%;border:2px solid #ffcf7f;background:url(tony.jpg) center 7%/210% auto;box-shadow:0 0 0 4px #080f1c,0 0 0 5px #ffc47f59}
+.pilot{text-align:left;gap:20px}
+.pilot strong{font-size:21px;color:white}
+#rank{color:#ffcf7f}
+.logo h1{background:linear-gradient(#fffadf 3%,#ffe6a4 36%,#bd8138 61%,#ffe6a0 85%);color:transparent;background-clip:text;-webkit-background-clip:text;filter:drop-shadow(0 3px 0 #742e18) drop-shadow(0 9px 15px #080910b0);padding:0 .08em .02em 0;letter-spacing:-.047em;font-size:min(9.55vw,16vh);font-style:normal;transform:skew(10deg);white-space:nowrap}
+.tag:before,.tag:after{background:#dfa348}
+.tag{letter-spacing:.52em}
+.deck{margin-left:8vw}
+.row.hot,.btn.hot{background:linear-gradient(110deg,#e32e31 0%,#a40d1c 95%);border:1px solid #ff765b;border-left:4px solid #ffc462;color:#fff;box-shadow:0 6px 36px #a00b1e55}
+.row.hot:hover,.btn.hot:hover{background:linear-gradient(105deg,#fc4544,#cf1625);color:white}
+.row:not(.hot){background:linear-gradient(100deg,#121a28ef,#121a28ba)}
+.eyebrow,small,.accent{color:#fed285}
+.frameIcon{font-size:28px;line-height:.8;color:var(--hot)}
+#grid{grid-template-columns:repeat(6,1fr)}
+.slot{overflow:hidden;aspect-ratio:1.22}
+.slot .moviePic{width:100%;height:100%;position:absolute;object-fit:cover;object-position:center 16%}
+.slot:nth-child(2) .moviePic{object-position:center 0;transform:scale(1.78);transform-origin:center top}
+.slot:nth-child(3) .moviePic{object-position:center 20%;transform:scale(1.5)}
+.slot:has(.moviePic) span,.slot:has(.moviePic) svg{z-index:1;background:#0d101abb;color:#fff;padding:1px 3px;border-radius:3px}
+.slot:has(.moviePic) svg{width:21px}
+#rack{max-height:90%;width:min(40vw,93vh)}
+.originalButton{margin:0 0 14px;font-size:14px;letter-spacing:.12em;color:#ffe4aa}
+.originalButton svg{width:16px}
+#spec h2{font-size:min(3vw,5vh)}
+.gallery{width:min(95vw,530px);padding:22px 30px}
+.gallery h2{font-size:32px;margin:6px 0 14px}
+.original{width:100%;display:grid;place-items:center;background:#02081186}
+.original img{max-width:100%;max-height:54dvh;object-fit:contain;user-select:auto}
+.thumbs{display:flex;gap:8px;justify-content:center;margin:12px 0}
+.thumb{width:58px;height:52px;overflow:hidden;border:1px solid #6c819b}
+.thumb img{object-fit:cover;object-position:center 10%;width:100%;height:100%}
+.thumb:nth-child(3) img{object-position:top}
+.thumb.chosen{border:2px solid #ffc574}
+.gallery .actions{margin:14px 0 0}
+#gauges .portrait{width:54px;height:54px;position:absolute;top:-64px;left:2px}
+@media(max-aspect-ratio:1/1){
+ #art{background:#070d19}
+ #photo{background:linear-gradient(0deg,#070d19 24%,transparent 63%,#070c1666),url(repulsor.jpg) center top 16%/max(100vw,64vh) auto no-repeat;mask-image:none}
+ #art:after{background:linear-gradient(0deg,#060c18,transparent 48%)}
+ .deck{margin:0 0 12vh}
+ .pilot{gap:10px}.pilot strong{font-size:15px}.portrait{width:45px;height:45px}
+ .logo h1{font-size:17.7vw}
+ footer{justify-content:space-between}footer>div{gap:4vw}footer button{font-size:clamp(10px,2.9vw,14px);letter-spacing:.05em;gap:5px}footer svg{font-size:14px}.album svg{display:none}
+ .frameIcon{font-size:21px}
+ #rack{width:auto;max-height:46vh}
+ #spec h2{font-size:5.6vw}
+ #spec .originalButton{font-size:12px;margin-bottom:8px}
+ #grid{grid-template-columns:repeat(6,1fr)}.slot{max-height:6.4vh}
+ #spec{top:14%}
+ .gallery{padding:20px}.gallery .btn{padding:10px;font-size:14px}
+}
+@media(pointer:coarse),(max-width:1000px),(max-height:620px){#gauges .portrait{display:none}}
+@media(max-height:540px) and (orientation:landscape){
+ .portrait{width:38px;height:38px}.pilot strong{font-size:14px}.pilot{gap:10px}.logo h1{font-size:15vh}
+ #rack{width:39vw}#grid{grid-template-columns:repeat(7,1fr)}
+ #spec{width:26vw}#spec .originalButton{margin-bottom:4px;font-size:12px}.original img{max-height:42vh}
+}
+
+
+#face{position:fixed;transform:translate(-50.45%,-22.35%);pointer-events:none;clip-path:polygon(36.82% 15.53%,37.27% 11.74%,39.09% 8.33%,42.73% 6.44%,46.82% 5.68%,52.27% 6.06%,58.18% 7.95%,60.91% 9.09%,62.73% 11.36%,62.73% 12.88%,64.55% 15.15%,64.55% 18.18%,63.64% 21.59%,64.55% 22.35%,64.09% 27.65%,62.73% 28.79%,61.82% 28.79%,59.55% 34.47%,59.55% 38.64%,55.00% 40.53%,45.91% 40.53%,41.36% 38.64%,40.45% 33.33%,39.09% 28.41%,38.18% 28.03%,37.73% 21.97%,37.73% 19.70%)}
+#spec .visor{color:#82edff}
+@media(max-height:530px) and (orientation:landscape){#spec .originalButton{font-size:10px;display:inline-flex;gap:4px;margin-right:8px}#spec .originalButton svg{width:12px}}
+@media(max-height:690px) and (orientation:portrait){#spec .originalButton{margin-bottom:4px}#spec .btn{margin-top:6px}}

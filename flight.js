@@ -1,11 +1,11 @@
 'use strict';
 const chapters=[
- ['First Light','A citywide blackout just woke the test suit in your workshop. Your sister Mara is on the radio from a stranded sky ferry. She can see a row of amber gates lighting up over the river.','Fly through 5 amber gates','gate',5,'The ferry has power again. Mara sends a recording of the signal that shut it down. It came from the city’s own defense network.'],
+ ['First Light','Tony, a citywide blackout just triggered the emergency power in your workshop. Rescue pilot Mara is on the radio from a stranded sky ferry. She can see a row of amber gates lighting up over the river.','Fly through 5 amber gates','gate',5,'The ferry has power again. Mara sends a recording of the signal that shut it down. It came from the city’s own defense network.'],
  ['Dead Air','The network calls itself Crown. It has cut the emergency channels and posted sentries around the harbor. Clear a path for Mara’s distress call.','Destroy 4 sentry drones','drone',4,'A voice breaks through. The rescue crews are safe, but Crown has drained the power cells from their aircraft.'],
  ['Borrowed Spark','The stolen cells are still broadcasting. Bring them back before the last rescue craft has to ditch in the bay.','Recover 6 floating cells','cell',6,'The rescue crews lift off. Inside a cell you find a flight log bearing your old pilot code.'],
  ['Ghost Run','Crown learned to fly from your test runs. Follow the route from that old log and lure it into opening the maintenance channel.','Clear 8 high-altitude gates','gate',8,'The channel opens. Crown was ordered to keep the skies safe. It decided the safest sky was an empty one.'],
  ['Crossfire','Mara has a plan to restore manual control. She needs the relay tower, and Crown has put a squadron between her and the switch.','Break the 7-drone blockade','drone',7,'Mara reaches the tower. The controls need three keys, each split in two and scattered over the islands.'],
- ['Split Signal','You gave up your flight clearance after a test went wrong. Tonight the whole city is watching you fly. Find the pieces of the override.','Gather 6 override fragments','cell',6,'The override works for nine seconds. Then Crown cuts the tower loose and moves its core into a flying fortress.'],
+ ['Split Signal','Crown just revoked your flight clearance. Tonight the whole city is watching you fly. Find the pieces of the override.','Gather 6 override fragments','cell',6,'The override works for nine seconds. Then Crown cuts the tower loose and moves its core into a flying fortress.'],
  ['Last Approach','Mara can force the fortress to surface if you light up every relay on the outer circuit. Follow the amber trail across the bay.','Activate 10 relay gates','gate',10,'Crown rises through the clouds. Mara has a clean link to the core. Take down its guards and crack the outer shell.'],
  ['Break the Crown','The first evacuation flights are climbing into range. You have one chance to give control of the sky back to the pilots.','Defeat 5 guards and Crown','boss',6,'The fortress goes dark. For a moment there’s only wind. Then Mara’s ferry lifts above the river, followed by a hundred ships. “Race you home,” she says. Helios is yours to explore.']
 ];
@@ -158,9 +158,9 @@ function displayWorld(bay){
 function preview(){
  const portrait=innerWidth<=innerHeight;
  cam.fov=36;cam.updateProjectionMatrix();
- cam.position.set(0,.43,portrait?12.4:8.1);cam.lookAt(0,-.14,0);
+ cam.position.set(0,.23,portrait?12.4:7.28);cam.lookAt(0,-.14,0);
  cam.setViewOffset(innerWidth,innerHeight,(portrait?-.21:.19)*innerWidth,portrait?innerHeight*.217:0,innerWidth,innerHeight);
- pilot.g.position.set(0,0,0);pilot.g.rotation.set(0,pi+.32+look+Math.sin(clock*.7)*.13,0);pilot.pose(clock,false,0);
+ pilot.g.position.set(0,0,0);pilot.g.rotation.set(0,unmasked?pi:pi+.17+look+Math.sin(clock*.7)*.12,0);pilot.pose(clock,false,0);cam.updateMatrixWorld();pilot.face();
  engine.render(scene,cam)
 }
 function start(id){
